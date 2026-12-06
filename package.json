@@ -1,0 +1,20 @@
+{
+  "name": "week7-static-page",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "第 7 周作业：用 React + Vite 做的个人静态页，发布到 GitHub Pages",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "vite": "^8.0.0"
+  }
+}
